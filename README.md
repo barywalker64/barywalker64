@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-<a href="https://www.instagram.com/aloo_posto12/?hl=en"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F.svg?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
-<a href="https://www.linkedin.com/in/bitthal-mandal-059a3342b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2.svg?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/aloo_posto12/?hl=en"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
+<a href="https://www.linkedin.com/in/bitthal-mandal-059a3342b/"><img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
 <a href="https://steamcommunity.com/profiles/76561199207290037/"><img src="https://img.shields.io/badge/Steam-Profile-171A21.svg?style=for-the-badge&amp;logo=steam&amp;logoColor=white" alt="Steam" /></a>
-<a href="https://open.spotify.com/user/63tv2gmd3lfy7kjkbqvfnmi57"><img src="https://img.shields.io/badge/Spotify-Listen-1DB954.svg?style=for-the-badge&amp;logo=spotify&amp;logoColor=white" alt="Spotify" /></a>
+<a href="https://open.spotify.com/user/63tv2gmd3lfy7kjkbqvfnmi57"><img src="https://img.shields.io/badge/Spotify-%231DB954.svg?style=for-the-badge&amp;logo=spotify&amp;logoColor=white" alt="Spotify Profile" /></a>
 <a href="https://www.youtube.com/@baryonyx7861"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000.svg?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube" /></a>
 </p>
